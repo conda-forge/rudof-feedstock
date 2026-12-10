@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.44"
+  version: "0.3.45"
   maturin_min: "1"
   maturin_max: "2"
   python_check_max: "3.15"
@@ -30,7 +30,7 @@ recipe:
 
 source:
   url: https://github.com/rudof-project/rudof/archive/refs/tags/${{ version }}.tar.gz
-  sha256: b3d79fd8deb77cbaf9fb6b13ccf640919e8c24b5fa589cc47fd692a14494ddda
+  sha256: 50d3b6aed5afe131e89d8b32d8f0688d891414f244d3c65e462698c1cccd8c0a
 
 build:
   number: 0
